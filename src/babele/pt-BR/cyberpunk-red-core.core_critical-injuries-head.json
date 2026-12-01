@@ -4,15 +4,30 @@
   "entries": {
     "Brain Injury": {
       "name": "Lesão Cerebral",
-      "description": "<p>Sofre −2 em todas as ações. A penalidade-base do Teste de Morte aumenta em 1.</p>"
+      "description": "<p>Sofre −2 em todas as ações. A penalidade-base do Teste de Morte aumenta em 1.</p>",
+      "effects": {
+        "Brain Injury": {
+          "name": "Lesão Cerebral"
+        }
+      }
     },
     "Broken Jaw": {
       "name": "Mandíbula Quebrada",
-      "description": "<p>Sofre −4 em todas as ações que dependam da fala.</p>"
+      "description": "<p>Sofre −4 em todas as ações que dependam da fala.</p>",
+      "effects": {
+        "Broken Jaw": {
+          "name": "Mandíbula Quebrada"
+        }
+      }
     },
     "Concussion": {
       "name": "Concussão",
-      "description": "<p>Sofre −2 em todas as ações.</p>"
+      "description": "<p>Sofre −2 em todas as ações.</p>",
+      "effects": {
+        "Concussion": {
+          "name": "Concussão"
+        }
+      }
     },
     "Cracked Skull": {
       "name": "Crânio Rachado",
@@ -24,11 +39,21 @@
     },
     "Damaged Ear": {
       "name": "Orelha Danificada",
-      "description": "<p>Se percorrer mais de 4 m a pé em um turno, não poderá realizar uma Ação de Movimento no turno seguinte. Sofre −2 nos testes de Percepção que envolvam a audição.</p>"
+      "description": "<p>Se percorrer mais de 4 m a pé em um turno, não poderá realizar uma Ação de Movimento no turno seguinte. Sofre −2 nos testes de Percepção que envolvam a audição.</p>",
+      "effects": {
+        "Damaged Ear": {
+          "name": "Orelha Danificada"
+        }
+      }
     },
     "Damaged Eye": {
       "name": "Olho Danificado",
-      "description": "<p>Sofre −2 nos ataques à distância e nos testes de Percepção que dependam da visão.</p>"
+      "description": "<p>Sofre −2 nos ataques à distância e nos testes de Percepção que dependam da visão.</p>",
+      "effects": {
+        "Damaged Eye": {
+          "name": "Olho Danificado"
+        }
+      }
     },
     "Foreign Object (H)": {
       "name": "Objeto Estranho (Cabeça)",
@@ -36,11 +61,21 @@
     },
     "Lost Ear": {
       "name": "Orelha Perdida",
-      "description": "<p>Perde a orelha afetada. Se percorrer mais de 4 m a pé em um turno, não poderá realizar uma Ação de Movimento no turno seguinte. Sofre −4 nos testes de Percepção que envolvam a audição. A penalidade-base do Teste de Morte aumenta em 1.</p>"
+      "description": "<p>Perde a orelha afetada. Se percorrer mais de 4 m a pé em um turno, não poderá realizar uma Ação de Movimento no turno seguinte. Sofre −4 nos testes de Percepção que envolvam a audição. A penalidade-base do Teste de Morte aumenta em 1.</p>",
+      "effects": {
+        "Lost Ear": {
+          "name": "Orelha Perdida"
+        }
+      }
     },
     "Lost Eye": {
       "name": "Olho Perdido",
-      "description": "<p>Perde o olho afetado. Sofre −4 nos ataques à distância e nos testes de Percepção que dependam da visão. A penalidade-base do Teste de Morte aumenta em 1.</p>"
+      "description": "<p>Perde o olho afetado. Sofre −4 nos ataques à distância e nos testes de Percepção que dependam da visão. A penalidade-base do Teste de Morte aumenta em 1.</p>",
+      "effects": {
+        "Lost Eye": {
+          "name": "Olho Perdido"
+        }
+      }
     },
     "Whiplash": {
       "name": "Lesão Cervical",

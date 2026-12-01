@@ -16,7 +16,12 @@
     },
     "Eraser": {
       "name": "Apagador",
-      "description": "<p>+2 em testes de Camuflar enquanto Ativado.</p>"
+      "description": "<p>+2 em testes de Camuflar enquanto Ativado.</p>",
+      "effects": {
+        "Eraser": {
+          "name": "Apagador"
+        }
+      }
     },
     "Flak": {
       "name": "Antiestilhaço",
@@ -36,7 +41,12 @@
     },
     "See Ya": {
       "name": "Até Mais",
-      "description": "<p>+2 em testes de Mapear enquanto Ativado.</p>"
+      "description": "<p>+2 em testes de Mapear enquanto Ativado.</p>",
+      "effects": {
+        "See Ya": {
+          "name": "Até Mais"
+        }
+      }
     },
     "Shield": {
       "name": "Escudo",
@@ -44,7 +54,12 @@
     },
     "Speedy Gonzalvez": {
       "name": "Speedy Gonzalvez",
-      "description": "<p>+2 em Velocidade enquanto Ativado.</p>"
+      "description": "<p>+2 em Velocidade enquanto Ativado.</p>",
+      "effects": {
+        "Speedy Gonzalvez": {
+          "name": "Speedy Gonzalvez"
+        }
+      }
     },
     "Superglue": {
       "name": "Supercola",
@@ -60,7 +75,12 @@
     },
     "Worm": {
       "name": "Verme",
-      "description": "<p>+2 em testes de Entrada Indireta enquanto Ativado.</p>"
+      "description": "<p>+2 em testes de Entrada Indireta enquanto Ativado.</p>",
+      "effects": {
+        "Worm": {
+          "name": "Verme"
+        }
+      }
     }
   }
 }

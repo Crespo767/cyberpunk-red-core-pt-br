@@ -7,7 +7,12 @@
     "Amplified Hearing": {
       "name": "Audição Amplificada",
       "description": "<p>Concede +2 em testes de Percepção que usam a audição.</p>",
-      "dvTable": ""
+      "dvTable": "",
+      "effects": {
+        "Amplified Hearing": {
+          "name": "Audição Amplificada"
+        }
+      }
     },
     "Anti-Dazzle": {
       "name": "Proteção Antibrilho",
@@ -17,7 +22,12 @@
     "Artificial Shoulder Mount": {
       "name": "Suporte de Ombro Artificial",
       "description": "<p> Permite instalar um par extra de braços cibernéticos. Os braços adicionais são vendidos &amp; instalados separadamente. </p> <blockquote> <p> * Instale o par extra de braços cibernéticos básicos normalmente; não instale os braços extras neste item. </p> </blockquote>",
-      "dvTable": ""
+      "dvTable": "",
+      "effects": {
+        "Artificial Shoulder Mount": {
+          "name": "Suporte de Ombro Artificial"
+        }
+      }
     },
     "Audio Recorder": {
       "name": "Gravador de Áudio",
@@ -27,7 +37,15 @@
     "AudioVox": {
       "name": "ÁudioVox",
       "description": "<p>Sintetizador com ajuste automático de voz. Concede +2 em testes de Atuação e Tocar Instrumento.</p>",
-      "dvTable": ""
+      "dvTable": "",
+      "effects": {
+        "AudioVox Acting": {
+          "name": "ÁudioVox (Atuação)"
+        },
+        "AudioVox Singing (Play Instrument)": {
+          "name": "ÁudioVox (Canto — Tocar Instrumento)"
+        }
+      }
     },
     "Big Knucks": {
       "name": "Nós dos Dedos Blindados",
@@ -57,7 +75,12 @@
     "Chemskin": {
       "name": "Pele Química",
       "description": "<p>+2 em Cuidados Pessoais quando também usa Techhair. Muda de cor.</p>",
-      "dvTable": ""
+      "dvTable": "",
+      "effects": {
+        "Chemskin & Techhair": {
+          "name": "Pele Química e Cabelo Tecnológico"
+        }
+      }
     },
     "Chipware Socket": {
       "name": "Soquete de Chipware",
@@ -147,7 +170,12 @@
     "Grafted Muscle and Bone Lace": {
       "name": "Músculos Enxertados e Reforço Ósseo",
       "description": "<p>Aumenta CORPO em 2 (e os atributos relacionados). Acumula; máximo de CORPO 10.</p>",
-      "dvTable": ""
+      "dvTable": "",
+      "effects": {
+        "Grafted Muscle & Bone Lace": {
+          "name": "Músculos Enxertados e Reforço Ósseo"
+        }
+      }
     },
     "Grapple Hand": {
       "name": "Mão com Gancho Retrátil",
@@ -182,17 +210,32 @@
     "Image Enhance": {
       "name": "Melhoria de Imagem",
       "description": "<p>Deve ser instalado em par. +2 em Percepção, Leitura Labial e Ocultar/Revelar Objeto ao usar a visão.</p>",
-      "dvTable": ""
+      "dvTable": "",
+      "effects": {
+        "Image Enhance": {
+          "name": "Melhoria de Imagem"
+        }
+      }
     },
     "Implanted Linear Frame β (Beta)": {
       "name": "Armação Linear Implantada β (Beta)",
       "description": "<ul> <li>Exige CORPO 8 e 2 implantes de músculos e reforço ósseo</li> <li> Aumenta seu CORPO para 14 (ajustando seus PV, Limite de Ferimentos e Teste de Morte) </li> </ul>",
-      "dvTable": ""
+      "dvTable": "",
+      "effects": {
+        "Implanted Linear Frame Beta": {
+          "name": "Armação Linear Implantada β (Beta)"
+        }
+      }
     },
     "Implanted Linear Frame ∑ (Sigma)": {
       "name": "Armação Linear Implantada Σ (Sigma)",
       "description": "<ul> <li>Exige CORPO 6 e implante de músculos e reforço ósseo</li> <li> Aumenta seu CORPO para 12 (ajustando seus PV, Limite de Ferimentos e Teste de Morte) </li> </ul>",
-      "dvTable": ""
+      "dvTable": "",
+      "effects": {
+        "Implanted Linear Frame Sigma": {
+          "name": "Armação Linear Implantada Σ (Sigma)"
+        }
+      }
     },
     "Independent Air Supply": {
       "name": "Suprimento de Ar Independente",
@@ -207,7 +250,12 @@
     "Internal Agent": {
       "name": "Agente Interno",
       "description": "<p>Agente embutido. Só áudio, mas pode ser vinculado a outros ciberequipamentos.</p>",
-      "dvTable": ""
+      "dvTable": "",
+      "effects": {
+        "Internal Agent": {
+          "name": "Agente Interno"
+        }
+      }
     },
     "Jump Booster": {
       "name": "Impulso de Salto",
@@ -217,7 +265,12 @@
     "Kerenzikov": {
       "name": "Kerenzikov",
       "description": "<p>Cibernética de velocidade. +2 permanente em Iniciativa.</p>",
-      "dvTable": ""
+      "dvTable": "",
+      "effects": {
+        "Kerenzikov": {
+          "name": "Kerenzikov"
+        }
+      }
     },
     "Level Damper": {
       "name": "Atenuador de Ruído",
@@ -227,7 +280,12 @@
     "Light Tattoo": {
       "name": "Tatuagem Luminosa",
       "description": "<p> Tatuagens luminosas. +2 em Vestimenta &amp; Estilo se você tiver pelo menos três instaladas. </p>",
-      "dvTable": ""
+      "dvTable": "",
+      "effects": {
+        "Light Tattoo": {
+          "name": "Tatuagem Luminosa"
+        }
+      }
     },
     "Low Light/IR/UV": {
       "name": "Visão em Baixa Luz/IV/UV",
@@ -267,7 +325,12 @@
     "Medscanner": {
       "name": "Escâner Médico",
       "description": "<p>Escâner médico incorporado que permite avaliar ferimentos rapidamente. Concede +2 em testes de Primeiros Socorros e Paramédico.</p>",
-      "dvTable": ""
+      "dvTable": "",
+      "effects": {
+        "Medscanner": {
+          "name": "Escâner Médico"
+        }
+      }
     },
     "Memory Chip": {
       "name": "Chip de Memória",
@@ -317,7 +380,12 @@
     "Pain Editor": {
       "name": "Editor de Dor",
       "description": "<p>Chipware. Remove as penalidades do estado Gravemente Ferido.</p>",
-      "dvTable": ""
+      "dvTable": "",
+      "effects": {
+        "Pain Editor": {
+          "name": "Editor de Dor"
+        }
+      }
     },
     "Plastic Covering (Cyber Arm)": {
       "name": "Revestimento Plástico (Ciberbraço)",
@@ -397,7 +465,12 @@
     "Sandevistan": {
       "name": "Sandevistan",
       "description": "<p>Cibernética de velocidade. +3 em Iniciativa por 1 min. Recarga de 1 hora.</p>",
-      "dvTable": ""
+      "dvTable": "",
+      "effects": {
+        "Sandevistan": {
+          "name": "Sandevistan"
+        }
+      }
     },
     "Scrambler/Descrambler": {
       "name": "Codificador/Decodificador",
@@ -477,12 +550,22 @@
     "Superchrome® Covering (Cyber Arm)": {
       "name": "Revestimento Superchrome® (Ciberbraço)",
       "description": "<p>Revestimento metálico para o braço. Concede +2 em Vestimenta &amp; Estilo.*</p> <p> <em >*Nota: os efeitos de Superchrome não se acumulam e devem ser controlados na aba Efeitos se vários itens Superchrome estiverem instalados.</em > </p>",
-      "dvTable": ""
+      "dvTable": "",
+      "effects": {
+        "Superchrome® Covering (Arm)": {
+          "name": "Revestimento Superchrome® (Ciberbraço)"
+        }
+      }
     },
     "Superchrome® Covering (Cyber Leg)": {
       "name": "Revestimento Superchrome® (Ciberperna)",
       "description": "<p>Revestimento metálico para sua perna. Concede +2 em Vestimenta &amp; Estilo.*</p> <p> <em >*Nota: os efeitos de Superchrome não se acumulam e devem ser controlados na aba Efeitos se vários itens Superchrome estiverem instalados.</em > </p>",
-      "dvTable": ""
+      "dvTable": "",
+      "effects": {
+        "Superchrome® Covering (Leg)": {
+          "name": "Revestimento Superchrome® (Ciberperna)"
+        }
+      }
     },
     "Tactile Boost": {
       "name": "Tato Aguçado",
@@ -497,22 +580,42 @@
     "Targeting Scope": {
       "name": "Mira de Precisão",
       "description": "<p>Opção de ciberolho que concede +1 em testes de Tiro Mirado. Necessária para disparar Munição Inteligente.</p>",
-      "dvTable": ""
+      "dvTable": "",
+      "effects": {
+        "Targeting Scope": {
+          "name": "Mira de Precisão"
+        }
+      }
     },
     "Techhair": {
       "name": "Cabelo Tecnológico",
       "description": "<p>+2 em Cuidados Pessoais com Chemskin. Muda a cor do cabelo.</p>",
-      "dvTable": ""
+      "dvTable": "",
+      "effects": {
+        "Chemskin & Techhair": {
+          "name": "Pele Química e Cabelo Tecnológico"
+        }
+      }
     },
     "Techscanner": {
       "name": "Escâner Técnico",
       "description": "<p>Contém uma variedade de gadgets e ferramentas embutidos. Fornece um bônus de +2 para vários testes de perícias de TEC. </p>",
-      "dvTable": ""
+      "dvTable": "",
+      "effects": {
+        "Techscanner": {
+          "name": "Escâner Técnico"
+        }
+      }
     },
     "TeleOptics": {
       "name": "Teleóptica",
       "description": "<p>Um telescópio no olho com alcance de até 800 m/jardas. +1 em disparo único ou mirado a mais de 50 m.</p>",
-      "dvTable": ""
+      "dvTable": "",
+      "effects": {
+        "TeleOptics": {
+          "name": "Teleóptica"
+        }
+      }
     },
     "Tool Hand": {
       "name": "Mão-ferramenta",
@@ -522,7 +625,12 @@
     "Toxin Binders": {
       "name": "Neutralizadores de Toxinas",
       "description": "<p>+2 em Resistir à Tortura/Drogas.</p>",
-      "dvTable": ""
+      "dvTable": "",
+      "effects": {
+        "Toxin Binders": {
+          "name": "Neutralizadores de Toxinas"
+        }
+      }
     },
     "Vampyres": {
       "name": "Presas Vampíricas",
@@ -537,7 +645,12 @@
     "Voice Stress Analyzer": {
       "name": "Analisador de Estresse Vocal",
       "description": "<p>+2 em Percepção Humana e Interrogação. Pode ativar um modo especial de \"detecção de mentira\".</p>",
-      "dvTable": ""
+      "dvTable": "",
+      "effects": {
+        "Voice Stress Analyzer": {
+          "name": "Analisador de Estresse Vocal"
+        }
+      }
     },
     "Web Foot": {
       "name": "Pé com Membranas",

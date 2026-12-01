@@ -8,7 +8,12 @@
     },
     "Broken Leg": {
       "name": "Perna Quebrada",
-      "description": "<p>Sofre −4 em MOV (mínimo de 1).</p>"
+      "description": "<p>Sofre −4 em MOV (mínimo de 1).</p>",
+      "effects": {
+        "Broken Leg": {
+          "name": "Perna Quebrada"
+        }
+      }
     },
     "Broken Ribs": {
       "name": "Costelas Quebradas",
@@ -16,11 +21,21 @@
     },
     "Collapsed Lung": {
       "name": "Pulmão Colapsado",
-      "description": "<p>Sofre −2 em MOV (mínimo de 1). A penalidade-base do Teste de Morte aumenta em 1.</p>"
+      "description": "<p>Sofre −2 em MOV (mínimo de 1). A penalidade-base do Teste de Morte aumenta em 1.</p>",
+      "effects": {
+        "Collapsed Lung": {
+          "name": "Pulmão Colapsado"
+        }
+      }
     },
     "Crushed Fingers": {
       "name": "Dedos Esmagados",
-      "description": "<p>Sofre −4 em todas as ações que envolvam a mão afetada.</p>"
+      "description": "<p>Sofre −4 em todas as ações que envolvam a mão afetada.</p>",
+      "effects": {
+        "Crushed Fingers": {
+          "name": "Dedos Esmagados"
+        }
+      }
     },
     "Dismembered Arm": {
       "name": "Braço Desmembrado",
@@ -32,7 +47,12 @@
     },
     "Dismembered Leg": {
       "name": "Perna Desmembrada",
-      "description": "<p>A perna é perdida. Sofre −6 em MOV (mínimo de 1) e não pode se esquivar de ataques. A penalidade-base do Teste de Morte aumenta em 1.</p>"
+      "description": "<p>A perna é perdida. Sofre −6 em MOV (mínimo de 1) e não pode se esquivar de ataques. A penalidade-base do Teste de Morte aumenta em 1.</p>",
+      "effects": {
+        "Dismembered Leg": {
+          "name": "Perna Desmembrada"
+        }
+      }
     },
     "Foreign Object": {
       "name": "Objeto Estranho",
@@ -44,7 +64,12 @@
     },
     "Torn Muscle": {
       "name": "Músculo Rasgado",
-      "description": "<p>Sofre −2 em ataques corpo a corpo.</p>"
+      "description": "<p>Sofre −2 em ataques corpo a corpo.</p>",
+      "effects": {
+        "Torn Muscle": {
+          "name": "Músculo Rasgado"
+        }
+      }
     }
   }
 }

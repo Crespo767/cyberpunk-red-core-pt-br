@@ -28,7 +28,12 @@
     },
     "Agent": {
       "name": "Agente",
-      "description": "<p>Smartphone com IA. +2 em Biblioteconomia e +2 em Vestimenta & Estilo, conforme a situação.</p>"
+      "description": "<p>Smartphone com IA. +2 em Biblioteconomia e +2 em Vestimenta & Estilo, conforme a situação.</p>",
+      "effects": {
+        "Agent": {
+          "name": "Agente"
+        }
+      }
     },
     "Airhypo": {
       "name": "Hipodélica",
@@ -96,7 +101,12 @@
     },
     "Flashlight": {
       "name": "Lanterna",
-      "description": "<p>10 h de luz com uma carga. Alcance de 100 m.</p>"
+      "description": "<p>10 h de luz com uma carga. Alcance de 100 m.</p>",
+      "effects": {
+        "Flashlight": {
+          "name": "Lanterna"
+        }
+      }
     },
     "Food Stick": {
       "name": "Barra de Comida",
@@ -108,7 +118,12 @@
     },
     "Glow Stick": {
       "name": "Bastão Luminoso",
-      "description": "<p>Duração: 10 h. Alcance: 4 m.</p>"
+      "description": "<p>Duração: 10 h. Alcance: 4 m.</p>",
+      "effects": {
+        "Glow Stick": {
+          "name": "Bastão Luminoso"
+        }
+      }
     },
     "Grapple Gun": {
       "name": "Lançador de Gancho",
@@ -132,11 +147,21 @@
     },
     "Linear Frame β (Beta)": {
       "name": "Armação Linear β (Beta)",
-      "description": "<p>Exoesqueleto. Exige 2 Plugues de Interface. Aumenta CORPO para 14 enquanto conectado; não altera PV nem Teste de Morte.</p>"
+      "description": "<p>Exoesqueleto. Exige 2 Plugues de Interface. Aumenta CORPO para 14 enquanto conectado; não altera PV nem Teste de Morte.</p>",
+      "effects": {
+        "Linear Frame Beta": {
+          "name": "Armação Linear β (Beta)"
+        }
+      }
     },
     "Linear Frame ∑ (Sigma)": {
       "name": "Armação Linear Σ (Sigma)",
-      "description": "<p>Exoesqueleto. Exige 1 Plugue de Interface. Aumenta CORPO para 12 enquanto conectado; não altera PV nem Teste de Morte.</p>"
+      "description": "<p>Exoesqueleto. Exige 1 Plugue de Interface. Aumenta CORPO para 12 enquanto conectado; não altera PV nem Teste de Morte.</p>",
+      "effects": {
+        "Linear Frame Sigma": {
+          "name": "Armação Linear Σ (Sigma)"
+        }
+      }
     },
     "Lock Picking Set": {
       "name": "Kit de Gazuas",
@@ -144,7 +169,12 @@
     },
     "Medscanner": {
       "name": "Escâner Médico",
-      "description": "<p>+2 em testes de Primeiros Socorros ou Paramédico.</p>"
+      "description": "<p>+2 em testes de Primeiros Socorros ou Paramédico.</p>",
+      "effects": {
+        "Medscanner": {
+          "name": "Escâner Médico"
+        }
+      }
     },
     "Medtech Bag": {
       "name": "Bolsa de Tecnomédico",
@@ -184,7 +214,12 @@
     },
     "Road Flare": {
       "name": "Sinalizador",
-      "description": "<p>Alcance: 100 m. Duração: 1 h.</p>"
+      "description": "<p>Alcance: 100 m. Duração: 1 h.</p>",
+      "effects": {
+        "Road Flare": {
+          "name": "Sinalizador"
+        }
+      }
     },
     "Rope (60m/yd)": {
       "name": "Corda (60 m/jardas)",
@@ -200,7 +235,12 @@
     },
     "Techscanner": {
       "name": "Escâner Técnico",
-      "description": "<p>+2 em várias perícias de TEC.</p>"
+      "description": "<p>+2 em várias perícias de TEC.</p>",
+      "effects": {
+        "Techscanner": {
+          "name": "Escâner Técnico"
+        }
+      }
     },
     "Techtool": {
       "name": "Ferramenta técnica",
