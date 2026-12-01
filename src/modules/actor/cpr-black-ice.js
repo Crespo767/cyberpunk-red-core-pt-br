@@ -95,9 +95,12 @@ export default class CPRBlackIceActor extends Actor {
       }
     }
 
-    let damageFormula = "1d6";
+    let damageFormula = this.system.damage;
     let programName = this.name;
-    let programData = {};
+    // The roll dialog reads program damage; without a program, both targets use the actor's own.
+    let programData = {
+      damage: { standard: damageFormula, blackIce: damageFormula },
+    };
     if (program) {
       damageFormula =
         this.system.class === "antiprogram"

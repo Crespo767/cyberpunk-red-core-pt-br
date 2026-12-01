@@ -34,7 +34,7 @@
       {{localize "CPR.global.generic.actions"}}
     </div>
     <div class="blackice-actions-value text-normal">
-      {{#if externalData.programUUID }}
+      {{#if damageFormula }}
         {{#if (cprCompare actor.system.class "!==" "other") }}
           <a class="rollable text-padding-right-normal"
              data-action="roll"
@@ -100,7 +100,11 @@
       </div>
       <div class="blackice-stats-dmg-value text-center"
            data-tooltip="{{localize 'CPR.blackIceSheet.damage'}}">
-        {{damageFormula}}
+        {{#if externalData.programUUID }}
+          {{damageFormula}}
+        {{else}}
+          <input name="system.damage" type="text" value="{{actor.system.damage}}"/>
+        {{/if}}
       </div>
     </div>
   </div>

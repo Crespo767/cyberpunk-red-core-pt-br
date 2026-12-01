@@ -48,6 +48,8 @@ export default class BlackIceDataModel extends CPRSystemDataModel.mixin() {
         initial: 100,
         min: 0,
       }),
+      // Used when the token is not linked to a Black ICE program.
+      damage: new fields.StringField({ initial: "" }),
       notes: new fields.HTMLField(),
     });
   }

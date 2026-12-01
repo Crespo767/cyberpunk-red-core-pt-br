@@ -104,9 +104,7 @@ export default class CPRBlackIceActorSheet extends CPRScrollableSheetMixin(
       }
     }
 
-    let damageFormula = SystemUtils.Localize(
-      "CPR.global.generic.notApplicable",
-    );
+    let damageFormula = this.actor.system.damage;
     if (program) {
       damageFormula =
         this.actor.system.class === "antiprogram"
