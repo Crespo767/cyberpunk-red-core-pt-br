@@ -1,4 +1,5 @@
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
+import yaml from "js-yaml";
 import { describe, expect, it } from "vitest";
 
 // The sheet links translated documents by their translated names, so a
@@ -46,6 +47,31 @@ describe("PT-BR drug effects", () => {
   it.each(drugs)("%s consumes one of its translated effects", (_, drug) => {
     const effects = Object.values(drug.effects).map((effect) => effect.name);
     expect(effects).toContain(drug.consumed);
+  });
+});
+
+describe("PT-BR active effect names", () => {
+  // Babele copies the original effect name onto the item unless the entry
+  // lists it under `effects`, so every compendium effect needs a translation.
+  const packDirs = {
+    core_cyberware: "core/cyberware",
+    core_gear: "core/gear",
+    core_programs: "core/programs",
+    "core_critical-injuries-body": "core/critical-injuries-body",
+    "core_critical-injuries-head": "core/critical-injuries-head",
+  };
+  const cases = Object.entries(packDirs).flatMap(([pack, dir]) => {
+    const root = new URL(`../../src/packs/${dir}/`, import.meta.url);
+    return readdirSync(root, { recursive: true })
+      .filter((file) => file.endsWith(".yaml"))
+      .map((file) => yaml.load(readFileSync(new URL(file, root), "utf8")))
+      .filter((doc) => doc.effects?.length)
+      .map((doc) => [pack, doc.name, doc.effects.map((e) => e.name)]);
+  });
+
+  it.each(cases)("%s / %s translates its effects", (pack, item, effects) => {
+    const translated = load(pack).entries[item]?.effects ?? {};
+    expect(effects.filter((name) => !translated[name]?.name)).toEqual([]);
   });
 });
 
