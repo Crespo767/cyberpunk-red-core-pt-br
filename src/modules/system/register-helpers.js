@@ -918,8 +918,9 @@ export default function registerHandlebarsHelpers() {
       } else if (sourceDoc.documentName === "Actor") {
         skillList.push(...sourceDoc.items.filter((i) => i.type === "skill"));
       }
+      // Core skill items keep their English name; only custom skills need it as the label.
       for (const skill of skillList) {
-        skillMap["bonuses.".concat(SystemUtils.slugify(skill.name))] =
+        skillMap["bonuses.".concat(SystemUtils.slugify(skill.name))] ??=
           skill.name;
       }
       return SystemUtils.Localize(skillMap[key]);
