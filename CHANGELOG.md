@@ -2,6 +2,14 @@
 
 # Changelog
 
+## Version 1.0.7.4
+
+### Bug Fixes
+
+- Active effect names from cyberware, gear, programs and critical injuries are now translated in PT-BR.
+- The skill changed by an active effect now shows its translated name (for example on the Effects tab, skill and role tooltips, and roll cards) instead of the internal English name.
+- The Skill Chip PT-BR description again notes that the skill level must be adjusted manually.
+
 ## Version 1.0.7.3
 
 ### Bug Fixes

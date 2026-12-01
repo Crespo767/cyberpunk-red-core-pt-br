@@ -2,6 +2,14 @@
 
 # Changelog
 
+## Versão 1.0.7.4 <!-- Version 1.0.7.4 -->
+
+### Correções
+
+- Os nomes dos efeitos de ciberequipamentos, equipamentos, programas e lesões críticas agora aparecem em português.
+- A perícia alterada por um efeito agora mostra o nome traduzido (aba Efeitos, dicas de perícia e de função, cartões de rolagem) em vez do nome interno em inglês.
+- A descrição do Chip de Perícia volta a avisar que o nível da perícia deve ser ajustado manualmente.
+
 ## Versão 1.0.7.3 <!-- Version 1.0.7.3 -->
 
 ### Correções
