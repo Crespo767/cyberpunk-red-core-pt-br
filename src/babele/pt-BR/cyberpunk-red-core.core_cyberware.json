@@ -504,7 +504,7 @@
     },
     "Skill Chip": {
       "name": "Chip de Perícia",
-      "description": "<p>Chipware.</p> <p>Define uma Perícia como 3, a menos que ela já seja &gt;3.</p>",
+      "description": "<p>Chipware.</p> <p>Define uma Perícia como 3, a menos que ela já seja &gt;3*.</p> <p><em>* Não automatizado: ajuste o nível da Perícia manualmente.</em></p>",
       "dvTable": ""
     },
     "Skin Weave": {
