@@ -2,6 +2,17 @@
 
 # Changelog
 
+## Version 1.0.7.5
+
+### New Features
+
+- Black ICE actors have their own damage formula, editable on the sheet while the token is not linked to a Black ICE program, and can roll it.
+
+### Bug Fixes
+
+- Configuring a Black ICE token from a program now copies the program's Black ICE type into the actor class (it was left empty) and copies its damage.
+- Rolling damage from a Black ICE with no linked program no longer breaks the roll dialog.
+
 ## Version 1.0.7.4
 
 ### Bug Fixes

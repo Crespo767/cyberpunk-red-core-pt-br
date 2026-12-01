@@ -2,6 +2,17 @@
 
 # Changelog
 
+## Versão 1.0.7.5 <!-- Version 1.0.7.5 -->
+
+### Novidades
+
+- O ator de Black ICE tem a própria fórmula de dano, editável na ficha enquanto o token não está ligado a um programa de Black ICE, e pode rolá-la.
+
+### Correções
+
+- Configurar um token de Black ICE a partir de um programa agora copia o tipo de Black ICE do programa para a classe do ator (antes ficava vazia) e copia o dano.
+- Rolar dano de um Black ICE sem programa ligado não quebra mais o diálogo de rolagem.
+
 ## Versão 1.0.7.4 <!-- Version 1.0.7.4 -->
 
 ### Correções
