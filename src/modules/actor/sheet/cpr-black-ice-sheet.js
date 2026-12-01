@@ -4,6 +4,7 @@ import SystemUtils from "../../utils/cpr-systemUtils.js";
 import createImageContextMenu from "../../utils/cpr-imageContextMenu.js";
 import CPRScrollableSheetMixin from "../../utils/cpr-scrollable-sheet.js";
 import { cprFormPrompt } from "../../dialog/cpr-dialog.js";
+import blackIceDataFromProgram from "../black-ice-from-program.js";
 
 const { ActorSheetV2 } = foundry.applications.sheets;
 const TextEditor = foundry.applications.ux.TextEditor.implementation;
@@ -231,19 +232,7 @@ export default class CPRBlackIceActorSheet extends CPRScrollableSheetMixin(
       const program = biPrograms.filter(
         (p) => p.uuid === dialogData.programUUID,
       )[0];
-      await this.actor.update({
-        name: program.name,
-        img: program.img,
-        "system.class": program.system.stats,
-        "system.stats": {
-          per: program.system.per,
-          spd: program.system.spd,
-          atk: program.system.atk,
-          def: program.system.def,
-          rez: program.system.rez,
-        },
-        "system.notes": program.system.description.value,
-      });
+      await this.actor.update(blackIceDataFromProgram(program));
       await this.actor.token.update({
         name: program.name,
         texture: {
