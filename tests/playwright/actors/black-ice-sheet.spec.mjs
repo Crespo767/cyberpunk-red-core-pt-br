@@ -23,7 +23,7 @@ const FIELD = {
   def: 'input[name="system.stats.def"]',
   rezValue: 'input[name="system.stats.rez.value"]',
   rezMax: 'input[name="system.stats.rez.max"]',
-  damageFormula: ".blackice-stats-dmg-value",
+  damage: 'input[name="system.damage"]',
   damageRoll: 'a.rollable[data-roll-type="damage"]',
   configureFromProgram:
     'a.configure-from-program[data-action="configureFromProgram"]',
@@ -96,7 +96,8 @@ test.describe("Black ICE world actor sheet", () => {
       await expect(actorSheet.locator(FIELD.rezMax)).toBeVisible();
       await expect(actorSheet.locator(FIELD.rezMax)).toBeEnabled();
 
-      await expect(actorSheet.locator(FIELD.damageFormula)).toHaveText("N/A");
+      await expect(actorSheet.locator(FIELD.damage)).toHaveValue("");
+      await expect(actorSheet.locator(FIELD.damage)).toBeEnabled();
       await expect(actorSheet.locator(FIELD.damageRoll)).toHaveCount(0);
       await expect(
         actorSheet.locator(FIELD.configureFromProgram),
@@ -163,6 +164,36 @@ test.describe("Black ICE world actor sheet", () => {
       const actorSheet = sheet(game, sheetId);
       await expect(actorSheet.locator(FIELD.rezValue)).toHaveValue("6");
       await expect(actorSheet.locator(FIELD.rezMax)).toHaveValue("12");
+    });
+
+    await test.step("a damage formula typed on the actor persists and rolls", async () => {
+      await setSheetField(game, sheetId, FIELD.damage, "2d6");
+      await waitForActorFields(game, actorId, { "system.damage": "2d6" });
+
+      sheetId = await closeAndReopenActorSheet(game, actorId);
+      const actorSheet = sheet(game, sheetId);
+      await expect(actorSheet.locator(FIELD.damage)).toHaveValue("2d6");
+
+      const messagesBefore = await chatMessageCount(game);
+      await actorSheet.locator(FIELD.damageRoll).click();
+
+      const dialog = game
+        .locator(".application")
+        .filter({ has: game.locator('button[data-action="confirm"]') });
+      const confirm = dialog.locator(
+        'button.cpr-dialog-button[data-action="confirm"]',
+      );
+      await expect(async () => {
+        await confirm.click();
+        await expect(dialog).toHaveCount(0, { timeout: 2000 });
+      }).toPass({ timeout: 20000 });
+
+      const messageId = await waitForNewChatMessage(game, messagesBefore);
+      const formula = await game.evaluate(
+        (id) => game.messages.get(id)?.rolls?.[0]?.formula ?? "",
+        messageId,
+      );
+      expect(formula).toContain("2d6");
     });
 
     await test.step("configure from program warns that only tokens can be linked", async () => {
